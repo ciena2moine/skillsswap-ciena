@@ -51,3 +51,8 @@ function matchSkillsToUser(userNeeds, skills) {
         );
     });
 }
+ module.exports = {
+  filterSkillsByCategory,
+  calculateTotalCosts,
+  matchSkillsToUser
+};

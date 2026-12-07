@@ -28,8 +28,8 @@ currently in this repository before submitting.
 Project Links
 - GitHub repository:
  https://github.com/cienatumoine/skillsswap-ciena-unit9
-- Live application: \(Add your deployed Vercel or Render URL\)
-- Jira project: \(Add your Jira project URL\)
+- Live application: (https://skillsswap-ciena-mvp.vercel.app/)
+- Jira project: (https://bushbeacs.atlassian.net/jira/software/projects/MTP/boards/3/backlog?selectedIssue=MTP-30)
 MVP Features
 The project work includes the following core interactions:
 - Browse available skill listings.
@@ -143,9 +143,9 @@ Screenshots
 Add screenshots of the working application to a folder such as
 screenshots/, then embed them below. Replace the example paths with
 the actual screenshot filenames.
-![Skill Swap home page](]())
-![Skill browsing and filtering]()
-![Cost calculator or matching feature]()
+![Skill Swap home page](https://skillsswap-ciena-mvp.vercel.app/#home)
+![Skill browsing and filtering](https://skillsswap-ciena-mvp.vercel.app/#skills)
+![Cost calculator or matching feature](https://skillsswap-ciena-mvp.vercel.app/#cost)
 Git Workflow
 The project should use feature branches for individual features or user
 stories, meaningful commit messages, and pull requests into the main
@@ -160,9 +160,9 @@ git push -u origin feature/feature-name
 Then open a pull request on GitHub, describe the change, review the
 diff, and merge after verification. Include links to the actual Sprint 1
 pull requests here:
-- Pull request 1: \(Add link\)
-- Pull request 2: \(Add link\)
-- Pull request 3: \(Add link\)
+- Pull request 1: (https://github.com/ciena2moine/skillsswap-ciena/pull/6)
+- Pull request 2: (https://github.com/ciena2moine/skillsswap-ciena/pull/5)
+- Pull request 3: (https://github.com/ciena2moine/skillsswap-ciena/pull/4)
 Troubleshooting
 - The page does not load correctly: Confirm that index.html,
  CSS, and JavaScript file paths match the repository structure.
